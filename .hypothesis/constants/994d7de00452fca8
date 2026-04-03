@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\rules\plan_rules.py
+# hypothesis_version: 6.151.10
+
+[80.0, 'No orphan walls.', 'at_least_one_room', 'error', 'graph_connected', 'info', 'no_orphan_walls', 'opening_fits_wall', 'wall_min_length', 'warning']

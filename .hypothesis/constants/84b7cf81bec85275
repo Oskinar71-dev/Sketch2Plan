@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\exporters\json_exporter.py
+# hypothesis_version: 6.151.10
+
+['conflicts', 'dimensions', 'is_closed', 'json', 'message', 'mm', 'openings', 'rooms', 'rule', 'units', 'utf-8', 'validation', 'walls', 'warnings']

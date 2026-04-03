@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\entities\project.py
+# hypothesis_version: 6.151.10
+
+['created', 'exported', 'plan_graph_id', 'processing', 'review', 'source_image_id', 'status', 'updated_at']

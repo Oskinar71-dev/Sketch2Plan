@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\constraints\geometric_constraints.py
+# hypothesis_version: 6.151.10
+
+['endpoint_coincident', 'fixed_length', 'inferred', 'parallel', 'perpendicular']

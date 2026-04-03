@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\exporters\dxf_exporter.py
+# hypothesis_version: 6.151.10
+
+[150.0, 100, 200, 'ANNOTATIONS', 'DIMENSIONS', 'OPENINGS', 'R2010', 'WALLS', 'dxf', 'height', 'insert', 'layer']

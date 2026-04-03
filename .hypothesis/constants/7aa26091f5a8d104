@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\exporters\exporter_factory.py
+# hypothesis_version: 6.151.10
+
+[', ', 'dxf', 'json', 'pdf', 'svg']

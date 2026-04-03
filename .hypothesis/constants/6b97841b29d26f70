@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\value_objects\__init__.py
+# hypothesis_version: 6.151.10
+
+['BoundingBox', 'ConfidenceScore', 'MM', 'Pixel', 'Point2D', 'ScaleReference', 'Segment2D']

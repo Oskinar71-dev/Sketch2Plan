@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\persistence\repositories\project_repo.py
+# hypothesis_version: 6.151.10
+
+[':memory:', 'created_at', 'id', 'name', 'plan_graph_id', 'source_image_id', 'status', 'updated_at']

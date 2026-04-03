@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\entities\__init__.py
+# hypothesis_version: 6.151.10
+
+['Dimension', 'Opening', 'OpeningKind', 'PlanGraph', 'PrimitiveSet', 'Project', 'ProjectStatus', 'Room', 'Severity', 'SourceImage', 'TextBox', 'ValidationFinding', 'ValidationReport', 'Wall', 'WallType']

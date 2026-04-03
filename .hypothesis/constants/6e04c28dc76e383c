@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\exporters\svg_exporter.py
+# hypothesis_version: 6.151.10
+
+[0.05, 0.1, 0.5, 'No walls to export.', 'opening', 'room-label', 'svg', 'wall']

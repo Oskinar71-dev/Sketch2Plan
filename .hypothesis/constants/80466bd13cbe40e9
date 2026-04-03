@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\domain\entities\plan_graph.py
+# hypothesis_version: 6.151.10
+
+['dimensions', 'id', 'openings', 'point', 'rooms', 'wall', 'walls']

@@ -1,0 +1,4 @@
+# file: C:\Users\Ordenador\Desktop\Sketch2Plan\app\infrastructure\persistence\database.py
+# hypothesis_version: 6.151.10
+
+['*.sql', './data/projects.db', ':memory:', 'PROJECT_DB_PATH', '_', 'migrations', 'utf-8', 'version']

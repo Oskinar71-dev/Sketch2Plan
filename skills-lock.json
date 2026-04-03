@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "opencv": {
+      "source": "tondevrel/scientific-agent-skills",
+      "sourceType": "github",
+      "computedHash": "6f16bd9781aeecf225ea10eadedbb2639934d0ef6fd001f12c71a2c7ca92e25b"
+    },
+    "python-pro": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "computedHash": "8d8f38505821c76cac7cbfb1d6dd84597fb46b9c4734ccb24bb4bf0d45d8634c"
+    },
+    "shapely-compute": {
+      "source": "parcadei/continuous-claude-v3",
+      "sourceType": "github",
+      "computedHash": "45d64900bd33e594bf48165f7e5f1209732a511bed0cf4242e6c89562a5284d5"
+    }
+  }
+}
